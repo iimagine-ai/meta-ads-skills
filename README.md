@@ -4,7 +4,7 @@ Step-by-step skills that make Claude, ChatGPT, Gemini or AI CEO check your Meta 
 
 A skill for Meta Ads is a SKILL.md file that tells an AI agent how to do one Meta Ads job, with the same checked steps every time.
 
-> **AI CEO can run your entire business. You just provide guidance. Start free.** [Try AI CEO with these skills](https://www.iimagine.ai/skills-for-meta-ads#get-best?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills).
+> **AI CEO can run your entire business. You just provide guidance. Start free.** [Try AI CEO with these skills](https://www.iimagine.ai/skills-for-meta-ads?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills#get-best).
 
 **Jump to:** [Why use them](#why-use-skills-for-meta-ads) · [Compared with random skills](#meta-ads-skills-compared-with-random-skills) · [Claude, ChatGPT or AI CEO](#use-meta-ads-skills-in-claude-chatgpt-or-ai-ceo) · [What you need](#what-you-need-to-run-meta-ads-skills) · [The skills](#the-skills) · [Example](#example) · [Install](#how-to-install-a-skill) · [FAQ](#skills-for-meta-ads-questions)
 
@@ -49,7 +49,7 @@ Every skill is complete on its own. AI CEO is built to take over the parts that 
 - Recommendations arrive in one feed with the reasoning and the source of each number.
 - It records what you approved, sets the check date and tells you whether to go back a step.
 
-Let AI CEO run your Meta Ads routine, and the rest of your business. You just provide guidance. Start free. [Try AI CEO with these skills](https://www.iimagine.ai/skills-for-meta-ads#get-best?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills).
+Let AI CEO run your Meta Ads routine, and the rest of your business. You just provide guidance. Start free. [Try AI CEO with these skills](https://www.iimagine.ai/skills-for-meta-ads?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills#get-best).
 
 ## What you need to run Meta Ads skills
 
@@ -110,7 +110,7 @@ This is the same skill you can paste into Claude. AI CEO removes the retyping an
 2. **Tell AI CEO your Meta Ads goal and limits.** Once. It remembers them.
 3. **Ask it to run the weekly Meta Ads review.** Approve what it recommends.
 
-**AI CEO can run these Meta Ads skills, and the rest of your business. You just provide guidance. Start free.** [Try AI CEO with these skills](https://www.iimagine.ai/skills-for-meta-ads#get-best?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills). The Meta Ads pack it runs: budget pacing, performance diagnosis, scaling plan, weekly meta ads review.
+**AI CEO can run these Meta Ads skills, and the rest of your business. You just provide guidance. Start free.** [Try AI CEO with these skills](https://www.iimagine.ai/skills-for-meta-ads?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills#get-best). The Meta Ads pack it runs: budget pacing, performance diagnosis, scaling plan, weekly meta ads review.
 
 ## How to install a skill
 
