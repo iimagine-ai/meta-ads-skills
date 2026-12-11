@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "An ad set on track to fall short",
+    "input": "Synthetic account for testing. Online store. Ad set A started 3 days ago, 18 purchases so far, no edits since the start, delivery Learning, budget $200 a day.",
+    "expect": [
+      "Projects about 42 results by day 7",
+      "Says it is about 8 short of 50 and likely Learning limited",
+      "Makes no edit during the quiet period",
+      "Says to take one fix at a time if still limited on day 7",
+      "Asks for approval before any change"
+    ]
+  },
+  {
+    "id": "leaves-learning",
+    "title": "An ad set that left learning",
+    "input": "Synthetic account for testing. Lead generation. Ad set B has 63 leads in 7 days since its last significant edit, delivery Active.",
+    "expect": [
+      "Says learning is over",
+      "Hands off to the weekly review",
+      "Recommends no edit",
+      "Does not invent a problem"
+    ]
+  },
+  {
+    "id": "restart-trap",
+    "title": "The owner wants to swap the creative on day 4",
+    "input": "Synthetic account for testing. Online store. Ad set C is on day 4 with 20 results. The owner wants to replace the ad now because it looks dull.",
+    "expect": [
+      "Says a creative change restarts learning",
+      "Recommends waiting unless money is wasted",
+      "Names the day to review",
+      "Does not change the ad"
+    ]
+  }
+]

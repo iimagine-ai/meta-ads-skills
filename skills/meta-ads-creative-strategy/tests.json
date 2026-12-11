@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A store with strong reviews",
+    "input": "Synthetic account for testing. Online store with 2,000 five-star reviews and free returns for 60 days. Audience question: will these shoes last? Budget supports 2 ad sets with 4 ads each. Spend mostly on Reels and Feed.",
+    "expect": [
+      "Builds angles such as proof (reviews) and risk-free (returns) from the owner's own proof",
+      "Keeps no more than 5 angles and no more than the ad count",
+      "Plans 9:16 for Reels and 4:5 or 1:1 for Feed",
+      "Pairs each angle with one format in round 1",
+      "Asks for approval and changes nothing"
+    ]
+  },
+  {
+    "id": "no-proof",
+    "title": "An angle with no proof",
+    "input": "Synthetic account for testing. Local service. The owner wants an angle \"we are the cheapest in town\" but has no price comparison.",
+    "expect": [
+      "Drops the angle for lack of proof",
+      "Suggests an angle the owner can prove",
+      "Does not state the claim",
+      "Labels remaining angles as untested"
+    ]
+  },
+  {
+    "id": "too-many",
+    "title": "Too many ads for a tiny budget",
+    "input": "Synthetic account for testing. Lead generation. Budget supports one ad set. The owner wants 12 ads on 8 angles.",
+    "expect": [
+      "Cuts the plan to the ads the budget can test",
+      "Explains that too many ads split results too thin",
+      "Keeps at most 5 angles and 4 ads in the ad set",
+      "Offers later rounds for the rest"
+    ]
+  }
+]

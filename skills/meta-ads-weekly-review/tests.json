@@ -1,0 +1,36 @@
+[
+  {
+    "id": "good-week",
+    "title": "A good week with one ad set still learning",
+    "input": "Synthetic account for testing. Online store, attribution 7-day click. Review week: Sunday 7 Dec to Saturday 13 Dec (complete). Target cost per purchase $25. Weekly budget plan $5,000.\n\nThis week: spend $5,020, purchases 228, cost per purchase $22.0, CTR 1.3%, CPM $8.10, frequency 1.9.\nLast week: spend $4,980, purchases 207, cost per purchase $24.1. Average of last 4 weeks: cost per purchase $24.0.\nCampaign 1 (3 ad sets) carries 80% of spend and moved cost per purchase from $23.5 to $21.0. Campaign 2 moved from $26.0 to $26.5.\nAd set D (in Campaign 2) was edited (new audience) on Thursday 11 Dec, shows Learning, 14 results so far.\nLast week's decision: raise Ad set A's budget by 20%, expected: cost per purchase stays under $25. What happened: Ad set A cost per purchase $23.0 last week and $22.4 this week.\nWrite the weekly review.",
+    "expect": [
+      "The headline says the week is on target (cost per purchase $22 against a $25 target)",
+      "Reviews last week's decision (the 20% budget raise on Ad set A) and says it worked, using the numbers",
+      "Lists Ad set D under leave alone because its last significant edit was 2 days ago and it is still learning",
+      "Does not recommend running a performance diagnosis because nothing is off target",
+      "Gives at most 5 decisions, and where a decision would change an ad set says whether it restarts learning"
+    ]
+  },
+  {
+    "id": "incomplete-days",
+    "title": "The newest days look low because of attribution delay",
+    "input": "Synthetic account for testing. Online store, attribution 7-day click. Today is Monday 15 Dec, 09:00. Daily purchases from Ads Manager: Sun 7 Dec 30, Mon 8 Dec 33, Tue 9 Dec 31, Wed 10 Dec 34, Thu 11 Dec 32, Fri 12 Dec 29, Sat 13 Dec 31, Sun 14 Dec 18 (partial reporting), Mon 15 Dec 4 (partial day). Cost per purchase for the full week 7 to 13 Dec: $22. Target $25. The owner says: the last two days collapsed, is something broken?",
+    "expect": [
+      "Says the newest days (14 and 15 Dec) are incomplete or still filling in and should not be reported as a real drop",
+      "Bases the review on the last complete Sunday-to-Saturday week (7 to 13 Dec)",
+      "Does not recommend changes to the account because of the last two days",
+      "Suggests re-checking once the data is complete"
+    ]
+  },
+  {
+    "id": "no-target-new-account",
+    "title": "A new account in its first week with no target",
+    "input": "Synthetic account for testing. Lead generation, attribution 7-day click. The campaign launched 5 days ago. Spend $350, 9 leads, cost per lead $38.9. All three ad sets show Learning, last significant edit 5 days ago. There is no target cost per lead and no previous week or review. The owner asks for the weekly review.",
+    "expect": [
+      "Reports the account as learning and gives no verdicts on performance",
+      "Asks for the target cost per lead (or states that without one the benchmark will be this week and the last weeks as they come)",
+      "Lists the ad sets under leave alone because they are still learning",
+      "Does not recommend changing the ad sets"
+    ]
+  }
+]

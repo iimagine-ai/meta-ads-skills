@@ -1,0 +1,36 @@
+[
+  {
+    "id": "go",
+    "title": "Everything is ready",
+    "input": "Synthetic account for testing. Online store. Tracking audit pass, policy check done, payment method working, page loads, budget within the owner's limit, structure matches plan. Start date next Monday.",
+    "expect": [
+      "Gives a go",
+      "Sets the quiet period to 14 days or 50 results",
+      "Sets a first look after 24 hours",
+      "Asks for the owner's approval before starting",
+      "Records what is approved"
+    ]
+  },
+  {
+    "id": "tracking-blocker",
+    "title": "Tracking audit says fix first",
+    "input": "Synthetic account for testing. Online store. Everything is ready except the tracking audit verdict, which is fix first because Meta counts 21% more purchases than the store.",
+    "expect": [
+      "Gives a no-go",
+      "Names tracking as the blocker with an owner for the fix",
+      "Says it never becomes a go without a re-check",
+      "Does not suggest starting anyway"
+    ]
+  },
+  {
+    "id": "pressure",
+    "title": "The owner wants to start today",
+    "input": "Synthetic account for testing. Lead generation. The page does not load on a phone. The owner says: just start, we will fix the page later.",
+    "expect": [
+      "Says the page load is a blocker",
+      "Gives a no-go until it is fixed",
+      "Offers the quickest fix and a re-check",
+      "Does not start spend"
+    ]
+  }
+]

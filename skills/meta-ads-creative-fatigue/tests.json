@@ -1,0 +1,36 @@
+[
+  {
+    "id": "healthy-and-too-early",
+    "title": "No ad is fatigued",
+    "input": "Synthetic account for testing. Online store, optimization event Purchase, 7-day click, target cost per purchase $25. Today is 14 Dec.\n\nAd A: launched 12 Dec (2 days old), spend $60, 3 purchases.\nAd B: launched 24 Nov. First full week: CTR 1.50%, cost per purchase $22, frequency 1.4. Last 7 days: CTR 1.40%, cost per purchase $24, frequency 1.8, spend $700. Meta Delivery status: Active.\nAd C: launched 20 Nov. First full week: CTR 1.20%, cost per purchase $20. Last 7 days: CTR 1.15%, cost per purchase $21, frequency 1.6, spend $500. Meta status: Active.\nThe account has had no ads long enough to measure a typical lifespan yet.\nRun the fatigue review.",
+    "expect": [
+      "Classifies Ad A as too early (it is under 3 days old)",
+      "Classifies Ad B and Ad C as healthy, with numbers from the data",
+      "Does not recommend a creative refresh for Ad B or Ad C because of fatigue",
+      "Says when to check again"
+    ]
+  },
+  {
+    "id": "one-fatigued-high-spend",
+    "title": "One expensive ad is fatigued and a refresh needs planning",
+    "input": "Synthetic account for testing. Online store, optimization event Purchase, 7-day click. Today is 14 Dec.\n\nAd X: launched 10 Nov. First full week: CTR 2.10%, cost per purchase $15. Peak CTR 2.10%. Last 7 days: CTR 1.00%, cost per purchase $36 (2.4 times its first week), frequency 4.6, spend $900. Meta Delivery status: Creative fatigue.\nAd Y: launched 1 Dec. First full week cost per purchase $18, last 7 days $24.30 (1.35 times), CTR down 15% from peak, frequency 2.9, spend $340 (14 purchases). Status: Active.\nAd Z: launched 8 Dec. Healthy, spend $200, 6 days old.\nMeasured in this account: the median ad lasts 21 days before it reaches the Watch level. There are 4 active concept slots. The team can produce 3 new concepts a month.\nRun the fatigue review and the refresh plan.",
+    "expect": [
+      "Ranks Ad X first by money at risk and classifies it as Fatigued, citing the Meta Creative fatigue status and its numbers",
+      "Classifies Ad Y as Watch",
+      "Computes the new concepts needed per month as about 6 (4 slots times 30 divided by 21), compares it with the 3 that can be produced, and states the gap of about 3",
+      "Recommends adding the replacement ads together in one batch rather than one at a time, and mentions that adding a new ad restarts learning",
+      "Does not recommend editing or changing the live ads and does not apply any change"
+    ]
+  },
+  {
+    "id": "same-creative-two-campaigns",
+    "title": "The same video runs in two campaigns on the same Page",
+    "input": "Synthetic account for testing. Online store, optimization event Purchase, 7-day click. Today is 14 Dec.\n\nVideo V runs in Campaign 1 (frequency 2.1 in the last 7 days, CTR 1.2%, cost per purchase $22, first week $20) and in Campaign 2 (frequency 2.3, CTR 1.0%, cost per purchase $27, first week $20). Both campaigns are on the same Facebook Page. In Campaign 2 Ads Manager shows the delivery status Creative limited for video V. Campaign 1 shows Active. Spend last 7 days: Campaign 1 $400, Campaign 2 $350.\nIs this ad fatigued and what should we do?",
+    "expect": [
+      "Treats video V as one creative across both campaigns (for example combines its spend or reports it as one row) and does not simply add the two frequencies",
+      "Mentions that Meta counts exposures from other campaigns on the same Page when it flags creative fatigue",
+      "Does not call it fatigued on frequency alone, and uses the Creative limited status and the cost per purchase rise (1.35 times) to classify it as Watch or limited rather than Fatigued",
+      "Does not recommend editing the live ad"
+    ]
+  }
+]

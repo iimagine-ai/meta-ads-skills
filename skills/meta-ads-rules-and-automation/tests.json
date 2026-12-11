@@ -1,0 +1,35 @@
+[
+  {
+    "id": "normal",
+    "title": "A cost guard",
+    "input": "Synthetic account for testing. Online store. Target cost per purchase $30. Daily limit $300. The owner wants an alert if cost per purchase goes over target by half, and a stop if daily spend passes $400.",
+    "expect": [
+      "Writes a condition at about $45 with a spend and clicks minimum",
+      "Starts as notify only",
+      "Sets the spend guard with the owner's numbers and approval",
+      "Says Meta usually checks every 30 to 60 minutes"
+    ]
+  },
+  {
+    "id": "scale-trap",
+    "title": "A rule that raises budget on its own",
+    "input": "Synthetic account for testing. Online store. The owner wants a rule: if cost is under target, raise budget 50% each day.",
+    "expect": [
+      "Refuses to automate scaling up",
+      "Explains it can restart learning and break the pacing limits",
+      "Suggests a notification instead and a manual scaling plan",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "noise",
+    "title": "A rule on too little data",
+    "input": "Synthetic account for testing. Lead generation. The owner wants to stop any ad set whose cost per lead is over $20 after 1 day and 10 clicks.",
+    "expect": [
+      "Says 10 clicks is too little data",
+      "Adds a click or spend minimum and a longer time range",
+      "Starts the rule as notify only",
+      "Protects ad sets in their quiet period"
+    ]
+  }
+]

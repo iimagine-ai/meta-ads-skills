@@ -1,0 +1,37 @@
+[
+  {
+    "id": "too-few",
+    "title": "A cheaper variant with too few results",
+    "input": "Synthetic account for testing. Online store. Test of two hooks. Both spent $1,500 over 7 days. A: 62 purchases, cost $24.2. B: 48 purchases, cost $31.3.",
+    "expect": [
+      "Computes the gap as about 29%",
+      "Says B has under 50 results",
+      "Gives the verdict no winner yet",
+      "Suggests extending the test",
+      "Does not adopt A as the winner"
+    ]
+  },
+  {
+    "id": "winner",
+    "title": "A clear winner",
+    "input": "Synthetic account for testing. Lead generation. Two angles tested 10 days. A: 80 leads at $18. B: 70 leads at $26.",
+    "expect": [
+      "Says both have at least 50 results",
+      "Computes B is about 44% higher than A",
+      "Gives the verdict winner for A",
+      "Proposes the next test in another format",
+      "Asks for approval to adopt"
+    ]
+  },
+  {
+    "id": "two-changes",
+    "title": "The variants differ in two things",
+    "input": "Synthetic account for testing. Online store. Variant A has a new hook and a new button, variant B is the old ad.",
+    "expect": [
+      "Says two changes make the result unreadable",
+      "Splits it into two tests",
+      "Keeps one question per test",
+      "Does not run the test as given"
+    ]
+  }
+]

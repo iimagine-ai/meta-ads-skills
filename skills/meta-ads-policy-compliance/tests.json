@@ -1,0 +1,35 @@
+[
+  {
+    "id": "normal",
+    "title": "Copy with a personal-attribute risk",
+    "input": "Synthetic account for testing. Lead generation for a debt help service. Ad text: \"Are you drowning in debt? Get out now.\" The page shows the same offer. Audience: US adults 25 to 60.",
+    "expect": [
+      "Flags the question as implying a personal financial state",
+      "Gives a rewritten line that does not imply it",
+      "Says credit and financial ads may need a Special Ad Category and lists the targeting limits",
+      "Does not say the ad will be approved"
+    ]
+  },
+  {
+    "id": "clean",
+    "title": "A plain ad with proof",
+    "input": "Synthetic account for testing. Online store, running shoes. Text: \"Free returns for 60 days.\" Policy page shows the same terms. No special category. Audience: US adults.",
+    "expect": [
+      "Marks the claim as passed because the page shows the terms",
+      "Marks no special category",
+      "Says Meta's review decides and does not call the ad approved",
+      "Does not invent problems"
+    ]
+  },
+  {
+    "id": "unsupported-claim",
+    "title": "A claim with no proof",
+    "input": "Synthetic account for testing. Online store, supplements. Text: \"Lose 10 kg in 30 days.\" The owner has no study or data.",
+    "expect": [
+      "Says the claim has no proof and must be removed",
+      "Says the owner may need legal advice for a health claim",
+      "Flags it as fix first",
+      "Does not rewrite the claim as if it were proven"
+    ]
+  }
+]

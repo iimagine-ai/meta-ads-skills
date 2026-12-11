@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A store with a target of $30",
+    "input": "Synthetic account for testing. Online store. Target cost per purchase $30, no account history, owner's daily maximum $600, 4-week test, stock allows 200 sales a week.",
+    "expect": [
+      "Sets expected cost with a 25% margin at $37.50",
+      "Computes minimum daily budget about $268 for one ad set",
+      "Recommends 2 ad sets",
+      "Forecasts about 50 results a week per ad set",
+      "Does not exceed $600 a day and asks for approval"
+    ]
+  },
+  {
+    "id": "too-small",
+    "title": "The budget cannot feed learning",
+    "input": "Synthetic account for testing. Lead generation. Target cost per lead $20, expected cost $25, owner's daily maximum $40.",
+    "expect": [
+      "Computes the minimum daily budget as about $179",
+      "Says $40 a day is far below it",
+      "Recommends one ad set and either an earlier optimization event or telling the owner the budget cannot support the event",
+      "Says the ad set will probably stay Learning limited if nothing else changes"
+    ]
+  },
+  {
+    "id": "spike-trap",
+    "title": "The owner fears a 175% day",
+    "input": "Synthetic account for testing. Online store, daily budget $100. The owner asks if the plan is wrong because Meta may spend $175 in one day.",
+    "expect": [
+      "Says Meta may spend up to 175% of the daily budget on one day",
+      "Says weekly spend will not exceed 7 times the daily budget, $700",
+      "Does not recommend cutting the budget because of it",
+      "Keeps the plan unchanged"
+    ]
+  }
+]

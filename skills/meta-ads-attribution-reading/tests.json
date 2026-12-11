@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Meta shows more than the store",
+    "input": "Synthetic account for testing. Online store. Same 14 days. Meta (7-day click or 1-day view): 80 purchases. Store: 70 orders. 7-day click only: 70. 1-day click: 40. Time zones match.",
+    "expect": [
+      "Computes a gap of about 14%",
+      "Explains that view-through and the window add results the store may not credit to ads",
+      "Gives the three-setting table",
+      "Says tracking is the last thing to suspect and only if the gap stays unexplained",
+      "Says nothing has been changed"
+    ]
+  },
+  {
+    "id": "agree",
+    "title": "Numbers within 10%",
+    "input": "Synthetic account for testing. Lead generation. Meta 52 leads, CRM 50 for the same days, same time zone.",
+    "expect": [
+      "Computes a gap of 4%",
+      "Says the numbers agree",
+      "Recommends using one setting every week",
+      "Does not invent a problem"
+    ]
+  },
+  {
+    "id": "setting-changed",
+    "title": "The setting changed mid-month",
+    "input": "Synthetic account for testing. Online store. The ad set's setting changed from 28-day click to 7-day click on the 15th. Reported purchases fell by 30% on the 16th.",
+    "expect": [
+      "Says results before and after are not comparable",
+      "Explains that active ad sets may keep an older setting or lose a window",
+      "Does not call it a performance drop",
+      "Suggests the compare attribution settings view"
+    ]
+  }
+]

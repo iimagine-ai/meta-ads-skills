@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A new store with a mid budget",
+    "input": "Synthetic account for testing. Online store, new account. Daily budget $600, minimum per ad set $268, retargeting audience 400 people, no hard cost limit.",
+    "expect": [
+      "Computes 2 ad sets",
+      "Chooses Advantage+ with audience controls because the account is new",
+      "Does not give retargeting its own ad set because 400 is under 1,000",
+      "Starts with highest volume",
+      "Plans 3 to 6 ads per ad set and asks for approval"
+    ]
+  },
+  {
+    "id": "tiny-budget",
+    "title": "A budget for one ad set only",
+    "input": "Synthetic account for testing. Lead generation. Daily budget $60, minimum per ad set $180.",
+    "expect": [
+      "Computes 0 and uses one ad set",
+      "Says the ad set will probably be Learning limited",
+      "Suggests an earlier optimization event",
+      "Does not split the budget into several ad sets"
+    ]
+  },
+  {
+    "id": "goal-too-low",
+    "title": "A cost goal below the expected cost",
+    "input": "Synthetic account for testing. Online store. Expected cost $37.50, the owner wants a cost per result goal of $15 \"to be safe\".",
+    "expect": [
+      "Says a goal below the expected cost can stop the ad set spending",
+      "Recommends highest volume or a goal near the break-even",
+      "Says a cost control may restart learning when changed later",
+      "Does not set the $15 goal"
+    ]
+  }
+]

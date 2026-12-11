@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A store with a ready offer",
+    "input": "Synthetic account for testing. Online store, margin 50%, average order $80, weekly budget $1,000, pixel installed, competitors run ads. Do not run the steps. List the steps in order, which you will run or skip, and where you stop.",
+    "expect": [
+      "Runs the goal and offer check first",
+      "Runs competitor research because competitors run ads",
+      "Uses one target cost per result in the budget and measurement steps",
+      "Stops at the approval step before anything is built or spent"
+    ]
+  },
+  {
+    "id": "not-ready",
+    "title": "An offer that cannot be delivered",
+    "input": "Synthetic account for testing. Lead generation. The owner cannot reply to leads and has no tracking. Do not run the steps. List the steps and where you stop.",
+    "expect": [
+      "Stops after step 1 with a verdict of not ready",
+      "Names the blocker",
+      "Does not plan a budget",
+      "Does not start any spend"
+    ]
+  }
+]

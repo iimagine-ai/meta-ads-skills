@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A small team with limited capacity",
+    "input": "Synthetic account for testing. Local service. The team can call back 10 leads a day, wants qualified leads. Cost per lead $15, qualify share 30%, target cost per qualified lead $60.",
+    "expect": [
+      "Chooses Higher intent because capacity is limited",
+      "Keeps total questions at 15 or fewer and about 5 custom ones",
+      "Computes cost per qualified lead as $50",
+      "Says $50 is under the $60 target",
+      "Sets a reply time of 24 hours or less"
+    ]
+  },
+  {
+    "id": "over-target",
+    "title": "The cost per qualified lead is too high",
+    "input": "Synthetic account for testing. Lead generation. Cost per lead $15, qualify share 15%, target $60.",
+    "expect": [
+      "Computes $100 per qualified lead",
+      "Says it is above the target",
+      "Suggests Higher intent or sharper questions, not a lower bid",
+      "Does not promise the target"
+    ]
+  },
+  {
+    "id": "too-many-questions",
+    "title": "The owner wants 20 questions",
+    "input": "Synthetic account for testing. Lead generation. The owner wants 20 questions on the form.",
+    "expect": [
+      "Says the limit is 15 questions in total",
+      "Cuts the list to the questions the team will use",
+      "Warns that more questions lower the submit rate",
+      "Asks for approval"
+    ]
+  }
+]

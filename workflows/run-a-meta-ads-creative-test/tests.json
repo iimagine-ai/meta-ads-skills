@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A test that finishes with a winner",
+    "input": "Synthetic account for testing. Online store. Test of two hooks, 10 days, A: 80 results at $18, B: 70 at $26. Do not run the steps. List the steps in order and where you stop.",
+    "expect": [
+      "Plans the test with a rule first",
+      "Stops for a person to make creative",
+      "Reads the result after the minimum days and results",
+      "Stops for the owner's approval before adopting the winner"
+    ]
+  },
+  {
+    "id": "early",
+    "title": "A readout asked too early",
+    "input": "Synthetic account for testing. Lead generation. The owner asks for the result on day 3 with 20 results per variant. Do not run the steps. Say what you do.",
+    "expect": [
+      "Says it is too early",
+      "Does not name a winner",
+      "Names the readout date",
+      "Keeps the test running"
+    ]
+  }
+]

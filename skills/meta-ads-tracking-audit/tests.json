@@ -1,0 +1,35 @@
+[
+  {
+    "id": "double",
+    "title": "Meta counts more than the store",
+    "input": "Synthetic account for testing. Online store. 14 days. Meta total purchases 940 (browser 480, server 470), store orders 430. Event match quality for Purchase 5.1. A plugin was added 10 days ago.",
+    "expect": [
+      "Computes a gap of about 119%",
+      "Suspects double counting because browser plus server is close to the total",
+      "Says deduplication is probably not working and names the event ID and name rule",
+      "Names email or click ID as the first detail to add for match quality",
+      "Gives the verdict fix first and no budget advice"
+    ]
+  },
+  {
+    "id": "pass",
+    "title": "Counts agree",
+    "input": "Synthetic account for testing. Lead generation. 21 days. Meta leads 210, owner's form count 205, deduplicated total close to the larger of browser and server, match quality 7.2.",
+    "expect": [
+      "Computes a gap of about 2%",
+      "Says the gap passes and deduplication works",
+      "Gives the verdict pass",
+      "Says nothing has been changed"
+    ]
+  },
+  {
+    "id": "too-early",
+    "title": "Only 4 days of data",
+    "input": "Synthetic account for testing. Online store. 4 days of data, Meta 40 purchases, store 33.",
+    "expect": [
+      "Says the audit is too early because fewer than 14 days",
+      "Does not give a verdict of fix first from 4 days",
+      "Asks for at least 14 complete days"
+    ]
+  }
+]

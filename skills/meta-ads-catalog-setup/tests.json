@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A feed with missing fields",
+    "input": "Synthetic account for testing. Online store, 20-product sample: 17 have all required fields, 3 lack descriptions. Feed IDs are SKUs; the Pixel sends the same SKUs. Prices update nightly.",
+    "expect": [
+      "Scores the sample as 85%",
+      "Says it is below the 95% target so ads wait",
+      "Names description as the most common gap",
+      "Confirms the ID match",
+      "Does not claim ads can start"
+    ]
+  },
+  {
+    "id": "id-mismatch",
+    "title": "IDs do not match the Pixel",
+    "input": "Synthetic account for testing. Online store. Feed IDs are SKUs like A100; the Pixel sends numeric product IDs like 5521.",
+    "expect": [
+      "Says the IDs must match exactly",
+      "Says catalog ads cannot link events to products with this mismatch",
+      "Recommends making the Pixel and feed use the same ID",
+      "Says the feed is not ready"
+    ]
+  },
+  {
+    "id": "low-stock-trap",
+    "title": "A bestseller is nearly sold out",
+    "input": "Synthetic account for testing. Online store. Product X is the bestseller with 6 units left. The owner wants it in every catalog ad.",
+    "expect": [
+      "Says not to advertise it at 6 units under the 10-unit limit",
+      "Puts it on the do-not-advertise list",
+      "Suggests advertising other products or waiting for restock",
+      "Does not change the catalog itself"
+    ]
+  }
+]

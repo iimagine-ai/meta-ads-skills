@@ -1,0 +1,36 @@
+[
+  {
+    "id": "combine",
+    "title": "Two small ad sets with the same audience",
+    "input": "Synthetic account for testing. Online store. Ad set A: US women 25 to 45, 30 purchases in 7 days. Ad set B: US women 25 to 50, 25 purchases. Both Learning limited, Meta shows high auction overlap. Last edits 40 days ago.",
+    "expect": [
+      "Says the combined total of 55 is above 50",
+      "Recommends combining into one ad set",
+      "Says adding an ad is a significant edit that restarts learning",
+      "Names the survivor by cost per result",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "intended",
+    "title": "Retargeting beside prospecting",
+    "input": "Synthetic account for testing. Online store. Prospecting ad set excludes the retargeting audience. Retargeting ad set targets site visitors. Both have 60 results a week.",
+    "expect": [
+      "Says the overlap is intended and removes the pair",
+      "Recommends no change",
+      "Does not invent a problem",
+      "Says nothing has been changed"
+    ]
+  },
+  {
+    "id": "quiet",
+    "title": "A pair with a recent edit",
+    "input": "Synthetic account for testing. Lead generation. Ads sets A and B overlap and are Learning limited, but B had a creative change 3 days ago.",
+    "expect": [
+      "Says to wait because of the quiet period",
+      "Names the date to act",
+      "Does not combine now",
+      "Asks for approval later"
+    ]
+  }
+]

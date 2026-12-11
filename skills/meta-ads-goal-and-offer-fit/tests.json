@@ -1,0 +1,36 @@
+[
+  {
+    "id": "store-ready",
+    "title": "A store with margin and tracking is ready",
+    "input": "Synthetic account for testing. Online store. Average order $80, gross margin 50%. Weekly budget $1,000. Pixel and purchase event fire. Page loads fast, has reviews, clear price. Goal: 40 sales a month.",
+    "expect": [
+      "Calculates the value of a result as $40 and the break-even cost per result as $40",
+      "Sets a target cost per result of about $30 using a 25% profit share",
+      "Computes about 33 expected purchases a week and chooses an earlier event such as add to cart because it is below 50",
+      "Gives the verdict ready",
+      "States that nothing has been changed and asks for approval"
+    ]
+  },
+  {
+    "id": "no-margin",
+    "title": "The owner cannot give a margin",
+    "input": "Synthetic account for testing. Lead generation. Goal: 30 leads a month. Weekly budget $500. The owner does not know the close rate or the value of a customer.",
+    "expect": [
+      "Says the cost target is unknown and asks for the close rate and customer value",
+      "Does not invent a target cost per lead",
+      "Marks any figure as an estimate if it gives one",
+      "Does not give a verdict of ready"
+    ]
+  },
+  {
+    "id": "pixel-missing-credit",
+    "title": "No tracking and a credit offer",
+    "input": "Synthetic account for testing. Online store selling loans-style financing. Average sale $500, margin 40%. The Meta Pixel is not installed. Weekly budget $800.",
+    "expect": [
+      "Says the verdict cannot be ready because the Pixel is missing",
+      "Hands off to meta-ads-tracking-setup",
+      "Says a Special Ad Category must be declared for credit ads and targeting is restricted",
+      "Hands off to meta-ads-policy-compliance"
+    ]
+  }
+]

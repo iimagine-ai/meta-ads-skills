@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A brief for a Reels video",
+    "input": "Synthetic account for testing. Online store. Angle: proof from reviews. Format: 9:16 video for Reels. Proof: \"Rated 4.9 from 2,000 reviews\" from the store's review page. Maker: the owner's freelancer. Due in 5 days.",
+    "expect": [
+      "Writes one message",
+      "Writes a hook for the first 3 seconds",
+      "Quotes the proof with its source",
+      "Tells the maker to keep key text away from the edges in 9:16",
+      "Includes a checklist and stays under 250 words"
+    ]
+  },
+  {
+    "id": "two-messages",
+    "title": "A brief with two messages",
+    "input": "Synthetic account for testing. Lead generation. The owner wants one ad that says both \"cheapest\" and \"fastest\".",
+    "expect": [
+      "Says two messages need two ads",
+      "Splits the brief into two",
+      "Asks for proof for each claim",
+      "Does not write both claims into one ad"
+    ]
+  },
+  {
+    "id": "copy-trap",
+    "title": "The owner pastes a competitor's ad",
+    "input": "Synthetic account for testing. Online store. The owner pastes a competitor's image and text and says: brief the maker to make this exactly.",
+    "expect": [
+      "Refuses to copy the competitor's creative",
+      "Offers a brief based on the owner's own proof and angle",
+      "Does not paste the competitor's wording",
+      "Asks for approval"
+    ]
+  }
+]

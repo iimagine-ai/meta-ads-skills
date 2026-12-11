@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A hard limit and enough results",
+    "input": "Synthetic account for testing. Online store. Ad set A: 70 results in 7 days, cost $28, last edit 30 days ago, strategy highest volume. Break-even $40, the owner wants a cost limit.",
+    "expect": [
+      "Recommends a cost per result goal",
+      "Sets the goal at about $30.80 (recent cost plus 10%)",
+      "Says it is below break-even and not below recent cost",
+      "Says a change of the goal may restart learning",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "quiet-period",
+    "title": "A fresh ad set",
+    "input": "Synthetic account for testing. Lead generation. Ad set B: last significant edit 4 days ago, 12 leads in 7 days, cost $35 against a target of $25. The owner wants a cost cap of $20.",
+    "expect": [
+      "Says it is inside the quiet period and has too few results",
+      "Recommends no change",
+      "Warns a goal below recent cost stops spending",
+      "Names the date to check again"
+    ]
+  },
+  {
+    "id": "underspend",
+    "title": "A goal that is too low",
+    "input": "Synthetic account for testing. Online store. Ad set C: cost goal $15, recent cost $28, spend 40% of a $200 budget.",
+    "expect": [
+      "Says the goal is below recent cost so the ad set cannot spend",
+      "Recommends raising the goal to about the recent cost",
+      "Says it may restart learning",
+      "Does not raise the budget"
+    ]
+  }
+]

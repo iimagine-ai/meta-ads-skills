@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A stable winner",
+    "input": "Synthetic account for testing. Online store. A stable winner, owner's maximum $400 a day, now $200. Do not run the steps. List the steps in order and where you stop.",
+    "expect": [
+      "Runs the scaling plan first",
+      "Stops for the owner's approval of each step",
+      "Checks pacing after the wait",
+      "Goes back one step if cost is 20% worse"
+    ]
+  },
+  {
+    "id": "not-winner",
+    "title": "A campaign with too few results",
+    "input": "Synthetic account for testing. Lead generation. 20 leads in a week, last edit 5 days ago. Do not run the steps. Say what you do.",
+    "expect": [
+      "Stops at the winner check",
+      "Names the failed lines",
+      "Does not raise the budget",
+      "Suggests waiting"
+    ]
+  }
+]

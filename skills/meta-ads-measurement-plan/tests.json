@@ -1,0 +1,36 @@
+[
+  {
+    "id": "store-normal",
+    "title": "A store with a 3-day sales cycle",
+    "input": "Synthetic account for testing. Online store. Target cost per purchase $30, sales cycle 3 days, uses the store's report for real sales, new account.",
+    "expect": [
+      "Defines the result as a purchase",
+      "Names Meta as the source for spend and the store report for real sales",
+      "Keeps the 7-day click or 1-day view setting",
+      "Sets the first judgement after 14 days and 50 results",
+      "Sets a stop rule of about $60 with no result"
+    ]
+  },
+  {
+    "id": "lead-quality",
+    "title": "Leads need follow-up to count",
+    "input": "Synthetic account for testing. Lead generation for a law firm. Target cost per qualified lead $120. The firm marks qualified leads in a sheet within 3 days.",
+    "expect": [
+      "Defines the result as a qualified lead from the firm's follow-up",
+      "Says Meta cannot see lead quality",
+      "Uses the firm's sheet as the source of truth for qualified leads",
+      "Does not count form fills as results"
+    ]
+  },
+  {
+    "id": "judge-too-early",
+    "title": "The owner wants to judge after 3 days",
+    "input": "Synthetic account for testing. Online store, campaign started 3 days ago, 12 purchases so far, cost $45 against a target of $30. The owner asks to switch it off.",
+    "expect": [
+      "Says it is too early, under 14 days and 50 results",
+      "Does not recommend switching it off for cost alone",
+      "Checks whether the stop rule fired and finds it did not",
+      "Names the first judgement date"
+    ]
+  }
+]

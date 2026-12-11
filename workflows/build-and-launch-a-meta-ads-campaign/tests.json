@@ -1,0 +1,25 @@
+[
+  {
+    "id": "store",
+    "title": "A store campaign",
+    "input": "Synthetic account for testing. Online store, plan and tracking done. Goal sales, not leads. Do not run the steps. List the steps in order, which you will run or skip, and where you stop for a person or an approval.",
+    "expect": [
+      "Skips the lead form step",
+      "Stops for a person to make the creative",
+      "Runs the policy check before the owner's approval",
+      "Does not start before a go and the approval",
+      "Ends with the learning-phase plan"
+    ]
+  },
+  {
+    "id": "no-go",
+    "title": "The pre-launch check fails",
+    "input": "Synthetic account for testing. Lead generation. At the pre-launch step the destination page does not load on a phone. Do not run the steps. Say what happens next.",
+    "expect": [
+      "Gives a no-go",
+      "Returns to the Skill that owns the blocker",
+      "Does not start",
+      "Repeats the approval if the pack changes"
+    ]
+  }
+]

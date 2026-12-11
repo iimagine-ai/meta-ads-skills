@@ -1,0 +1,25 @@
+[
+  {
+    "id": "store",
+    "title": "A store with a feed",
+    "input": "Synthetic account for testing. Online store on Shopify with a product feed and no tracking. Do not run the steps. List the steps in order, which you will run or skip, and where you stop for a person.",
+    "expect": [
+      "Starts with account setup",
+      "Stops for the owner to grant access",
+      "Runs tracking setup then stops for installation",
+      "Runs the audit and the catalog step because it is a store",
+      "Ends with the owner's approval"
+    ]
+  },
+  {
+    "id": "service",
+    "title": "A service with no catalog",
+    "input": "Synthetic account for testing. Local service. Pixel installed, no product feed. Do not run the steps. List the steps and which you skip.",
+    "expect": [
+      "Skips the catalog step and writes no catalog",
+      "Still runs the audit and the compliance check",
+      "Does not pass on a fix-first verdict",
+      "Stops for the owner's approval"
+    ]
+  }
+]
