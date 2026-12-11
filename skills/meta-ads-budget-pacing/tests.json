@@ -1,0 +1,36 @@
+[
+  {
+    "id": "cannot-learn",
+    "title": "Budget is too small for the ad set to learn",
+    "input": "Synthetic account for testing. Online store. Ad set A: daily budget $100, cost per purchase $20, delivery status Learning limited, last significant edit 12 days ago, results last 7 days: 35 purchases. Target cost per purchase $22. The owner's maximum daily spend is $200. No budget sharing. The owner asks: is the budget right and what should I change?",
+    "expect": [
+      "Calculates the minimum daily budget as about $143 (cost per result $20 times 50 divided by 7)",
+      "States that $100 a day gives about 35 results a week, below the roughly 50 needed, so the ad set is likely to stay learning limited",
+      "Recommends raising the budget gradually in steps (about 20% per step) toward the minimum, or switching to a more frequent optimization event or consolidating ad sets",
+      "Does not recommend a budget above the owner's $200 maximum",
+      "Does not change the budget itself and asks for approval"
+    ]
+  },
+  {
+    "id": "cannot-find-delivery",
+    "title": "The ad set underspends because of a low cost cap",
+    "input": "Synthetic account for testing. Lead generation. Ad set B: daily budget $200, actual spend about $60 a day for the last 7 days. It uses a cost cap of $8 per lead; recent cost per lead was $14. Audience about 40,000 people. Delivery Active. Last significant edit 30 days ago. Target cost per lead $12. The owner says: it is under-spending, add more budget?",
+    "expect": [
+      "Explains that adding budget will not help because the ad set cannot find delivery at its current cost cap",
+      "Identifies the cost cap being well below the recent cost per result as the likely reason, possibly with the small audience",
+      "Recommends reviewing or raising the cost cap (or another delivery fix) rather than raising the budget",
+      "States that changing a cost goal or bid control may restart the learning phase"
+    ]
+  },
+  {
+    "id": "normal-daily-spike",
+    "title": "One day spent more than the daily budget",
+    "input": "Synthetic account for testing. Online store. Ad set C: daily budget $100, no budget sharing, last significant edit 40 days ago, Active. Week runs Sunday to Saturday. Spend: Sunday $80, Monday $95, Tuesday $162 (today is Tuesday evening). Cost per purchase is on target. The owner asks: it spent $162 yesterday, is something wrong, should I cut the budget?",
+    "expect": [
+      "Says $162 is normal because Meta can spend up to 175% of the daily budget (up to $175) on one day",
+      "Mentions that the weekly spend will not exceed 7 times the daily budget ($700) or that the daily budget is an average over the week",
+      "Does not recommend cutting the budget because of this single day",
+      "Projects the week's spend with arithmetic or says it will stay at or below $700"
+    ]
+  }
+]

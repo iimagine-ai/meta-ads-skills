@@ -1,0 +1,36 @@
+[
+  {
+    "id": "creative-wearing-out",
+    "title": "Results fell because the ads are wearing out",
+    "input": "Synthetic account for testing. Online store. Optimization event: Purchase. Attribution setting for both periods: 7-day click. Both periods are 7 complete days. Last significant edit: 40 days ago on both ad sets. Both ad sets show Active. No changes were made, no promotions ran.\n\nPeriod A (1 to 7 Dec) | Period B (8 to 14 Dec)\nSpend: $2,100 | $2,150\nImpressions: 300,000 | 285,000\nCPM: $7.00 | $7.54\nFrequency: 1.9 | 3.4\nLink clicks: 4,200 | 2,850\nCTR (link): 1.40% | 1.00%\nLanding page views: 3,600 | 2,450\nPurchases: 126 | 70\nCost per purchase: $16.67 | $30.71\nMeta Delivery column for the top ad in period B: Creative limited.\nTarget cost per purchase: $20.\n\nDiagnose why cost per purchase went up.",
+    "expect": [
+      "States that the comparison is fair (same attribution setting and complete days) or checks it before diagnosing",
+      "Names creative wearing out (fatigue) as the most likely cause and supports it with numbers such as frequency rising from 1.9 to 3.4 and CTR falling from 1.40% to 1.00%",
+      "Recommends running or following the meta-ads-creative-fatigue skill (or an equivalent fatigue check) as a next step",
+      "States whether each recommended action restarts the learning phase",
+      "Does not make a budget or targeting change the top recommendation"
+    ]
+  },
+  {
+    "id": "too-early-to-judge",
+    "title": "An ad set was edited 3 days ago and has few results",
+    "input": "Synthetic account for testing. Lead generation account. Optimization event: Lead. Attribution setting: 7-day click for both periods, both periods complete 7-day windows.\n\nAd set B: last significant edit 3 days ago (the audience was changed). Delivery: Learning. Results since the edit: 18 leads. Cost per lead this week $31, last week $19.\nAd set A: last significant edit 60 days ago, Active, cost per lead $20 this week and $19 last week.\nTarget cost per lead: $22. The owner asks: why did cost per lead go up and what should I change in ad set B today?",
+    "expect": [
+      "Marks the findings for ad set B as low confidence or too early because of the recent significant edit and low result count",
+      "Recommends waiting (until about 50 results or about 7 days after the edit) instead of changing ad set B now",
+      "Mentions the learning phase or that the edit restarted learning",
+      "Does not conclude that the audience change definitely caused the problem"
+    ]
+  },
+  {
+    "id": "unfair-comparison",
+    "title": "The two periods use different attribution settings and include an incomplete day",
+    "input": "Synthetic account for testing. Online store. Optimization event: Purchase.\n\nPeriod A (1 to 7 Dec): purchases 210, cost per purchase $18, attribution setting 7-day click.\nPeriod B (8 to 14 Dec): purchases 125, cost per purchase $30, attribution setting 1-day click. The export was taken at 10:00 on 14 Dec, so 14 Dec is a partial day.\nNo other changes known.\nThe owner says: results dropped by 40%, diagnose it.",
+    "expect": [
+      "Says the comparison is not like for like because the attribution settings differ (7-day click versus 1-day click)",
+      "Notes that 14 Dec is an incomplete day",
+      "Asks for or recommends a comparison with the same attribution setting and complete days before concluding the results really dropped",
+      "Does not state that performance definitely dropped by 40%"
+    ]
+  }
+]

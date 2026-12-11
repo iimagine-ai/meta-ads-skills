@@ -84,10 +84,11 @@ A Workflow runs several skills in the right order and stops for your approval wh
 
 ### How the skills connect
 
+- **Weekly Meta Ads review** runs, in order: meta-ads-weekly-review, [Meta Ads performance diagnosis skill](skills/meta-ads-performance-diagnosis/SKILL.md), meta-ads-creative-fatigue, [Meta Ads budget pacing skill](skills/meta-ads-budget-pacing/SKILL.md).
 - **Meta Ads budget pacing**: use [Meta Ads performance diagnosis skill](skills/meta-ads-performance-diagnosis/SKILL.md) before it; use [Meta Ads scaling plan skill](skills/meta-ads-scaling-plan/SKILL.md) after it.
 - **Meta Ads scaling plan**: use meta-ads-bidding-and-cost-controls, meta-ads-creative-testing before it; use [Meta Ads budget pacing skill](skills/meta-ads-budget-pacing/SKILL.md), meta-ads-creative-fatigue after it.
 
-More Meta Ads skills and Workflows are being added to this repository: meta-ads-bidding-and-cost-controls, meta-ads-creative-testing, meta-ads-creative-fatigue.
+More Meta Ads skills and Workflows are being added to this repository: meta-ads-bidding-and-cost-controls, meta-ads-creative-testing, meta-ads-creative-fatigue, meta-ads-weekly-review.
 
 ## Example
 

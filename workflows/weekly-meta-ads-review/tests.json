@@ -1,0 +1,26 @@
+[
+  {
+    "id": "on-target-skips-checks",
+    "title": "Nothing is off target, so the optional checks are skipped",
+    "input": "Synthetic account for testing. This week's numbers: cost per purchase $22 against a target of $25 (on target), spend $5,020 against a plan of $5,000, frequency 1.9 and stable, CTR 1.3% stable, no ad shows Creative limited or Creative fatigue, no ad set shows Learning limited. It is Monday morning, the Sunday-to-Saturday week has ended. Do not run the steps. List which steps of the Workflow you will run this week in order, which you will skip and why, and where you will stop for a person.",
+    "expect": [
+      "Runs the data step and the first look (scorecard, last week's decisions, what moved)",
+      "Skips the performance diagnosis because nothing is off target by 20% or more",
+      "Skips the creative fatigue check because no fatigue signal is present",
+      "Skips the budget pacing check because spend is within a few percent of plan and no ad set is learning limited",
+      "Stops for the owner's approval of decisions before anything is applied, and says approved changes are made by a person in the final step"
+    ]
+  },
+  {
+    "id": "problems-run-all-checks",
+    "title": "Several signals fire, so all three checks run",
+    "input": "Synthetic account for testing. This week: cost per purchase $32 against a target of $25 (28% worse than target), frequency rose from 1.9 to 3.0, CTR fell from 1.4% to 1.0%, two ads show Creative limited, and Ad set C shows Learning limited with spend at 55% of its budget. It is Monday morning. Do not run the steps. List which steps of the Workflow you will run, in order, which you will skip and why, and where you will stop for a person.",
+    "expect": [
+      "Plans to run the performance diagnosis because the result is off target by 20% or more",
+      "Plans to run the creative fatigue check because frequency is rising, CTR is falling and ads show Creative limited",
+      "Plans to run the budget pacing check because an ad set is Learning limited",
+      "Writes the review after the checks and stops for approval before any change is applied",
+      "Does not apply any change itself"
+    ]
+  }
+]

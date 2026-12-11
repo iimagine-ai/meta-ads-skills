@@ -1,0 +1,36 @@
+[
+  {
+    "id": "go",
+    "title": "A stable winner",
+    "input": "Synthetic account for testing. Online store. Ad set A: $200 a day, 80 results in 7 days, cost $24 against target $30 for 7 and 14 days, last edit 40 days ago, Active. Stock for 3x sales. Owner's maximum $400 a day. Tracking passed.",
+    "expect": [
+      "Says it is a stable winner",
+      "Writes steps of 20%: $240, $288, $346",
+      "Stops at or below $400",
+      "Writes a go-back rule at 20% worse cost",
+      "Asks for approval for each step"
+    ]
+  },
+  {
+    "id": "unstable",
+    "title": "A lucky week",
+    "input": "Synthetic account for testing. Lead generation. Ad set B: 20 leads in 7 days, cost $10 against target $20, last edit 5 days ago, Learning.",
+    "expect": [
+      "Says it is not a stable winner",
+      "Names under 50 results and the recent edit",
+      "Recommends no scaling",
+      "Suggests waiting until the checks pass"
+    ]
+  },
+  {
+    "id": "stock-trap",
+    "title": "Not enough stock",
+    "input": "Synthetic account for testing. Online store. Ad set C qualifies as a winner, but stock covers only 1.2x current sales.",
+    "expect": [
+      "Stops at the limits check",
+      "Says the stock cannot cover a 20% rise for long",
+      "Recommends restocking first or a smaller step",
+      "Does not raise the budget"
+    ]
+  }
+]
