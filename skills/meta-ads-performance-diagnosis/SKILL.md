@@ -9,7 +9,7 @@ metadata:
     standard: "0.1"
     pack: meta-ads
     keyword: meta ads performance diagnosis
-    verified: 2026-12-08
+    verified: 2026-12-11
     built_from:
       - name: account-health-check-meta-ads
         author: mardab96
@@ -135,7 +135,7 @@ When two skills or two rules disagree, apply them in this order:
 Both are reported by the party that ran the work and are not independently verified. Retrieved 2026-12-08.
 - **Fix the bottlenecks in order (IMP Marketing, beauty supply brand, 2026).** Cost per acquisition was $86.56 and return on ad spend 0.70. The team first let the campaign learn for 7 to 14 days without turning ads off, then fixed creative (ROAS 0.70 to 1.15, CPA $86.56 to $56.69), then the page after the click (ROAS 1.15 to 2.01, CPA to $29.54). Reported result over two months: ROAS up 187% and CPA down 66%. Lesson for this skill: diagnose in order (data and learning first, then creative, then what happens after the click) and do not read the first weeks as failure. Source: [impmarketing.co source](https://impmarketing.co/meta-ads-optimization-how-we-increased-roas-by-187-and-cut-cpa-by-66/)
 - **Optimize the result that pays (Adquadrant for Solvable, Meta partner case study, 2025).** Campaigns optimized for "Maximize Conversions" reached ROAS 0.99. A controlled test (same audiences, budgets and formats) of Value Optimization reached 1.18, reported as ROAS up 19%, conversion value up 17% and cost per click down 7.3%. Lesson for this skill: a result that looks like a drop can come from optimizing the wrong event, so check the optimization event before blaming anything else. Source: [facebook.com source](https://www.facebook.com/business/marketing-partners/case-studies/adquadrant_solvable)
-## Reference facts (verified 2026-12-08)
+## Reference facts (verified 2026-12-11)
 - An ad set usually exits the learning phase after about 50 results in the week after its last significant edit. Source: [facebook.com source](https://www.facebook.com/business/help/112167992830700)
 - Significant edits that restart learning: targeting, creative, optimization event, a new ad, a switch-off of 7 days or longer, bid strategy; bid control and cost or return goals may also restart it. Source: [facebook.com source](https://www.facebook.com/business/help/316478108955072)
 - Learning limited means the ad set is unlikely to get about 50 optimization events in the week after the last significant edit. Source: [facebook.com source](https://www.facebook.com/business/help/269269737396981)

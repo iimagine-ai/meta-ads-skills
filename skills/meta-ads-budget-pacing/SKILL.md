@@ -9,7 +9,7 @@ metadata:
     standard: "0.1"
     pack: meta-ads
     keyword: meta ads budget pacing
-    verified: 2026-12-08
+    verified: 2026-12-11
     built_from:
       - name: facebook-ads-budget-pacing
         author: coupler-io
@@ -114,7 +114,7 @@ When two skills or two rules disagree, apply them in this order:
 Both are reported by the party that ran the work and are not independently verified. Retrieved 2026-12-08.
 - **Reallocating on early signals (Sweat Pants Agency, premium pet brand, 2025).** The team moved budget toward creatives and audiences that showed low cost per acquisition and stable results at higher spend and pulled back when performance dipped, judging new tests within days. Reported: spend up 6.7 times while ROAS rose 10.8% and monthly net profit went from $114K to $563K. Lesson for this skill: move budget by evidence, in controlled steps, and keep a way back. Source: [sweatpantsagency.com source](https://sweatpantsagency.com/scaling-facebook-ads-case-study)
 - **Patience before changes (IMP Marketing, beauty supply brand, 2026).** In the first phase the team kept ads running for 7 to 14 days and did not change or switch off creatives early, so the delivery system could learn, and accepted a low ROAS meanwhile. Later the team reduced spend on weaker creatives and gave more room to stronger angles. Reported over two months: ROAS up 187% and CPA down 66%. Lesson for this skill: do not judge or change an ad set before it has had time and enough results. Source: [impmarketing.co source](https://impmarketing.co/meta-ads-optimization-how-we-increased-roas-by-187-and-cut-cpa-by-66/)
-## Reference facts (verified 2026-12-08)
+## Reference facts (verified 2026-12-11)
 - Daily budget is an average across the week (Sunday to Saturday). The most Meta spends in one day is 175% of the daily budget, and the weekly maximum is 7 times the daily budget. Ad set budget sharing can share up to 20% of a flexible daily budget. A mid-week change is prorated with up to 25% of the daily budget added for flexibility. Source: [facebook.com source](https://www.facebook.com/business/help/190490051321426)
 - An ad set usually exits learning after about 50 results in the week after its last significant edit. Source: [facebook.com source](https://www.facebook.com/business/help/112167992830700)
 These facts can change. Before relying on one, open its source and use the current text if it differs.

@@ -9,7 +9,7 @@ metadata:
     standard: "0.1"
     pack: meta-ads
     keyword: weekly meta ads review
-    verified: 2026-12-08
+    verified: 2026-12-11
     built_from:
       - name: facebook-ads-performance-report
         author: coupler-io
@@ -75,7 +75,7 @@ When two skills or two rules disagree, apply them in this order:
 - **A new campaign still learning:** report it as learning and do not recommend changes.
 ## Case studies
 The case studies for each step are in the Skills it uses: meta-ads-weekly-review (regular review that ends in decisions), meta-ads-performance-diagnosis (fix bottlenecks in order), meta-ads-creative-fatigue (planned refresh) and meta-ads-budget-pacing (move budget by evidence). Reported by the parties that ran them, not independently verified; retrieved 2026-12-08. Sources: [impmarketing.co source](https://impmarketing.co/meta-ads-optimization-how-we-increased-roas-by-187-and-cut-cpa-by-66/) and [sweatpantsagency.com source](https://sweatpantsagency.com/scaling-facebook-ads-case-study)
-## Reference facts (verified 2026-12-08)
+## Reference facts (verified 2026-12-11)
 - Meta's weekly budget runs Sunday to Saturday. Source: [facebook.com source](https://www.facebook.com/business/help/190490051321426)
 These facts can change. Before relying on one, open its source and use the current text if it differs.
 In AI CEO this Workflow runs by itself every week, reads your account and waits for your approval at every decision.

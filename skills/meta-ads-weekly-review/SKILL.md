@@ -9,7 +9,7 @@ metadata:
     standard: "0.1"
     pack: meta-ads
     keyword: meta ads weekly review
-    verified: 2026-12-08
+    verified: 2026-12-11
     built_from:
       - name: facebook-ads-performance-report
         author: coupler-io
@@ -119,7 +119,7 @@ When two skills or two rules disagree, apply them in this order:
 Both are reported by the party that ran the work and are not independently verified. Retrieved 2026-12-08.
 - **Reviewing regularly and moving spend (IMP Marketing, beauty supply brand, 2026).** After the first phase the team reviewed performance regularly, reduced spend on weaker creatives and gave more room to angles with stronger results, then fixed the page after the click. Reported over two months: ROAS up 187% and CPA down 66%; and the case study's FAQ advises comparing Meta's reported ROAS with the store's own revenue data. Lesson for this skill: a regular review that ends in a small number of decisions, checked against the store's own numbers. Source: [impmarketing.co source](https://impmarketing.co/meta-ads-optimization-how-we-increased-roas-by-187-and-cut-cpa-by-66/)
 - **Cut or scale within days (Sweat Pants Agency, premium pet brand, 2025).** New creatives and audience tests were judged on early signals and either scaled or cut within days; underperformers were not left to linger. Reported: spend up 6.7 times, ROAS up 10.8%. Lesson for this skill: every weekly decision is scale, hold or cut, with a reason. Source: [sweatpantsagency.com source](https://sweatpantsagency.com/scaling-facebook-ads-case-study)
-## Reference facts (verified 2026-12-08)
+## Reference facts (verified 2026-12-11)
 - Meta's weekly budget runs Sunday to Saturday. Source: [facebook.com source](https://www.facebook.com/business/help/190490051321426)
 - Attribution settings 1-day click, 7-day click, 28-day click and 1-day view can be compared in reporting. Source: [facebook.com source](https://www.facebook.com/business/help/654970342692714)
 - Ad sets usually exit learning after about 50 results in the week after the last significant edit. Source: [facebook.com source](https://www.facebook.com/business/help/112167992830700)

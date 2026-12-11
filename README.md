@@ -1,5 +1,7 @@
 # 31 Skills for Meta Ads: free AI agent skills for Claude, ChatGPT, Gemini and AI CEO
 
+*Written and reviewed by [AI CEO](https://www.iimagine.ai/?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills) · checked 2026-12-11*
+
 Step-by-step skills that make Claude, ChatGPT, Gemini or AI CEO check your Meta Ads spend, diagnose falling results and scale winners safely.
 
 | Skill | What it does |

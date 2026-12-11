@@ -9,7 +9,7 @@ metadata:
     standard: "0.1"
     pack: meta-ads
     keyword: meta ads creative fatigue
-    verified: 2026-12-08
+    verified: 2026-12-11
     built_from:
       - name: creative-fatigue-review-meta-ads
         author: mardab96
@@ -124,7 +124,7 @@ When two skills or two rules disagree, apply them in this order:
 All are reported by the party that ran the work and are not independently verified. Retrieved 2026-12-08.
 - **Constant refresh at higher spend (Sweat Pants Agency, premium pet brand, 2025).** The team launched 40 or more new creatives a month to prevent fatigue as spend rose, kept a fixed mix of formats (native-style demonstrations, scripted user-generated videos, feature-focused images) and saw performance fall whenever the mix broke. Reported: spend up 6.7 times, monthly net profit from $114K to $563K, ROAS up 10.8%. Lesson for this skill: plan new creative from the measured lifespan of ads and keep a format mix, not only volume. Source: [sweatpantsagency.com source](https://sweatpantsagency.com/scaling-facebook-ads-case-study)
 - **A fixed rotation rule (Creekside Marketing, B2B medical software, 2026).** Ads were sorted red, yellow or green, losers were cut after a fixed window and proven winners stayed live; combined with optimizing on the booked-demo event, cost per booked demo fell from $250 to $310 or more in early tests to $59 to $89 in the best ad sets, with 417 demos booked from the main campaign. Lesson for this skill: use a written status rule and a fixed review window instead of judging ads by feel. Source: [creeksidemarketingpros.com source](https://creeksidemarketingpros.com/blog/meta-ads-case-studies/)
-## Reference facts (verified 2026-12-08)
+## Reference facts (verified 2026-12-11)
 - Creative limited: cost per result higher than earlier ads but under twice as much. Creative fatigue: twice as much or more. Exposures from other campaigns on the same Page are counted. A warning can appear before publishing if fatigue may occur in the first 7 days. Source: [facebook.com source](https://www.facebook.com/business/help/1346816142327858)
 - Adding a new ad to an ad set is a significant edit that restarts learning. Source: [facebook.com source](https://www.facebook.com/business/help/316478108955072)
 These facts can change. Before relying on one, open its source and use the current text if it differs.
