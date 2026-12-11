@@ -2,6 +2,8 @@
 
 Free Meta Ads skills for Claude, ChatGPT, Gemini and AI CEO. Each skill does one job, uses Meta's current rules with dates and sources, and never changes your account without your approval.
 
+> **AI CEO can run your entire business. You just provide guidance. Start free.** [Start free with AI CEO](https://www.iimagine.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills).
+
 Skills for Meta Ads are instruction files (a SKILL.md) that teach an AI agent to do one Meta Ads job properly: check that spend is on track, find out why results fell, plan a safe scale-up. Give one to Claude, ChatGPT or Gemini and the agent follows the same careful steps every time, instead of improvising from memory.
 
 This pack is free and open source (MIT). Use the skills on their own in any AI agent, or let AI CEO run them for you as a Workflow, with your goals, limits and history already loaded.
@@ -48,7 +50,7 @@ The skills work in any agent. AI CEO is built to add the part that is hard to do
 - It records what you approved, sets the check date and tells you whether to go back a step.
 - It is designed to flag problems even when you have not asked.
 
-[Try AI CEO free](https://www.iimagine.ai/?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills), or skip it: every skill here is complete on its own.
+**AI CEO can run these Meta Ads skills for you, and your entire business. You just provide guidance. Start free.** That includes the Meta Ads pack: budget pacing, performance diagnosis, scaling plan, weekly meta ads review. [Start free with AI CEO](https://www.iimagine.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills), or skip it: every skill here is complete on its own.
 
 ## What you need
 
@@ -109,7 +111,7 @@ Prefer another agent? Paste the skill into Claude, ChatGPT or Gemini, answer its
 
 - **Claude Code:** copy the skill's folder (for example `skills/meta-ads-budget-pacing`) into `~/.claude/skills/` for every project, or `.claude/skills/` for one project.
 - **Claude, ChatGPT, Gemini and other agents:** open the skill's `SKILL.md`, paste it into the chat or the agent's instructions, and say what you want done. The skill first asks about your tools, goal, model and limits.
-- **AI CEO:** [create a free account](https://www.iimagine.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills) and ask it to run the Meta Ads Workflow.
+- **AI CEO:** [start free](https://www.iimagine.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills) and ask it to run the Meta Ads Workflow. AI CEO can run your entire business. You just provide guidance. Start free.
 
 You can also read every skill in full on the web: [skills for Meta Ads on iimagine.ai](https://www.iimagine.ai/skills-for-meta-ads?utm_source=github&utm_medium=readme&utm_campaign=meta-ads-skills).
 
